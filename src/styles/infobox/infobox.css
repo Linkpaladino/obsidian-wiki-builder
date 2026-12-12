@@ -1,0 +1,128 @@
+.wiki-builder-infobox {
+  width: 300px;
+  max-width: 100%;
+  margin: 0;
+  background: #111719;
+  border: 2px solid var(--wiki-builder-main, var(--wiki-builder-global-main, #245768));
+  border-radius: 8px;
+  overflow: hidden;
+  box-sizing: border-box;
+  font-size: 13px;
+}
+
+.wiki-builder-title {
+  background: var(--wiki-builder-main, var(--wiki-builder-global-main, #245768));
+  color: white;
+  text-align: center;
+  font-size: 19px;
+  font-weight: bold;
+  padding: 12px;
+}
+
+.wiki-builder-section {
+  background: var(--wiki-builder-main, var(--wiki-builder-global-main, #245768));
+  color: white;
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 8px;
+}
+
+.wiki-builder-infobox table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0;
+}
+
+.wiki-builder-infobox td {
+  padding: 8px;
+  border-bottom: 1px solid #30434b;
+  vertical-align: top;
+}
+
+.wiki-builder-infobox td:first-child {
+  width: 35%;
+  color: white;
+  font-weight: bold;
+}
+
+.wiki-builder-infobox td:last-child {
+  color: #80cbd3;
+}
+
+/* Mantém apenas as divisórias horizontais dos campos. */
+.wiki-builder-infobox table td {
+  border-left: none !important;
+  border-right: none !important;
+}
+
+.wiki-builder-title {
+  position: relative;
+}
+
+.wiki-builder-title .wiki-builder-edit {
+  appearance: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  min-height: 36px;
+  margin: 4px auto 0;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  box-shadow: none;
+  color: #fff;
+  cursor: pointer;
+  line-height: 1;
+  position: relative;
+  z-index: 1;
+  pointer-events: auto;
+}
+
+.wiki-builder-title .wiki-builder-edit svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  pointer-events: none;
+}
+
+.wiki-builder-title .wiki-builder-edit:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+.wiki-builder-title .wiki-builder-edit:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.markdown-reading-view .wiki-builder-edit {
+  display: none !important;
+}
+
+.markdown-source-view.is-live-preview .wiki-builder-edit {
+  display: block;
+}
+
+.wiki-builder-image {
+  padding: 8px;
+  background: #111719;
+  text-align: center;
+}
+
+.wiki-builder-image img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 360px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 4px;
+  object-fit: contain;
+  object-position: center center;
+}
+

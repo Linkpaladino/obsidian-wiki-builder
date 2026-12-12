@@ -1,0 +1,108 @@
+.modal:has(> .modal-content.wiki-builder-float-editor-modal) {
+  width: min(740px, calc(100vw - 32px));
+  max-width: calc(100vw - 32px);
+  min-width: 0;
+}
+
+.modal > .modal-content.wiki-builder-float-editor-modal {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding-right: 26px;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+.wiki-builder-float-editor-modal *,
+.wiki-builder-float-editor-modal *::before,
+.wiki-builder-float-editor-modal *::after {
+  box-sizing: border-box;
+}
+
+.wiki-builder-float-editor-hint {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin: 0 0 18px;
+}
+
+.wiki-builder-float-editor-colors {
+  margin: 0 0 16px;
+}
+
+.wiki-builder-float-editor-colors h3,
+.wiki-builder-float-editor-section h3 {
+  margin: 0 0 10px;
+  padding: 0 0 12px;
+  font-size: 18px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.wiki-builder-float-editor-section {
+  margin: 16px 0 22px;
+}
+
+/* Evita borda dupla no primeiro controle de cada seção. */
+.wiki-builder-float-editor-modal .wiki-builder-float-editor-colors > h3 + .setting-item,
+.wiki-builder-float-editor-modal .wiki-builder-float-editor-section > h3 + .setting-item {
+  border-top: 0 !important;
+  padding-top: 0;
+}
+
+.wiki-builder-float-editor-section .setting-item {
+  min-width: 0;
+  gap: 12px;
+}
+
+.wiki-builder-float-editor-section .setting-item-control {
+  max-width: 100%;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+
+.wiki-builder-float-editor-section input[type=text],
+.wiki-builder-float-editor-section textarea {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.wiki-builder-float-editor-section textarea {
+  min-height: 62px;
+  resize: vertical;
+}
+
+/* Mantém a área de edição da legenda mais larga. */
+.wiki-builder-float-editor-modal .wiki-builder-float-editor-caption-setting {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: nowrap;
+  gap: 16px;
+}
+
+.wiki-builder-float-editor-modal .wiki-builder-float-editor-caption-setting .setting-item-info {
+  flex: 0 1 32%;
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.wiki-builder-float-editor-modal .wiki-builder-float-editor-caption-setting .setting-item-description {
+  white-space: normal;
+  line-height: 1.4;
+}
+
+.wiki-builder-float-editor-modal .wiki-builder-float-editor-caption-setting .setting-item-control {
+  flex: 1 1 0;
+  width: auto;
+  min-width: 0;
+  padding: 0;
+  align-self: flex-start;
+}
+
+.wiki-builder-float-editor-modal .wiki-builder-float-editor-caption-setting textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: 100px;
+  resize: none;
+}
+

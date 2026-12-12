@@ -1,0 +1,297 @@
+/* Editor de Infobox em telas estreitas. Não afeta a Infobox renderizada. */
+@media (max-width: 820px), (pointer: coarse) {
+  .modal:has(> .modal-content.wiki-builder-document-modal) {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .modal > .modal-content.wiki-builder-document-modal {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding-inline: 14px;
+    overflow-x: hidden;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-basics {
+    min-width: 0;
+    padding: 12px;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-section-body,
+  .wiki-builder-document-modal .wiki-builder-field-editor {
+    min-width: 0;
+    padding-inline: 10px;
+  }
+
+  .wiki-builder-document-modal .setting-item,
+  .wiki-builder-document-modal .setting-item-info,
+  .wiki-builder-document-modal .setting-item-control {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .wiki-builder-document-modal input[type="text"] {
+    box-sizing: border-box;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  /* Cada imagem: informações, título, seletor e ações de ordenação. */
+  .wiki-builder-document-modal .wiki-builder-gallery-editor-row .setting-item {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-gallery-editor-row .setting-item-info {
+    flex: 0 0 auto;
+    width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-gallery-editor-row .setting-item-control {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    width: 100%;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-gallery-editor-row .setting-item-control input[type="text"],
+  .wiki-builder-document-modal .wiki-builder-gallery-editor-row .setting-item-control button:first-of-type {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-gallery-editor-row .setting-item-control button:has(svg) {
+    width: 100%;
+    min-width: 0;
+    height: 38px;
+    min-height: 38px;
+  }
+
+  /* Ações das seções em uma linha própria, sem sobrepor o título. */
+  .wiki-builder-document-modal .wiki-builder-section-wrapper {
+    min-width: 0;
+    padding-top: 46px;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-section-drag-handle {
+    top: 8px;
+    left: 10px;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-section-actions {
+    top: 8px;
+    right: 10px;
+    height: 36px;
+    gap: 6px;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-section-actions > .wiki-builder-section-action-btn {
+    flex: 0 0 36px;
+    width: 36px;
+    min-width: 36px;
+    height: 36px;
+    min-height: 36px;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-section-summary {
+    min-height: 48px;
+    padding: 10px;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-section-name {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-section-count {
+    margin-left: auto;
+  }
+
+  /* Os nomes dos campos não precisam dividir a linha com os controles. */
+  .wiki-builder-document-modal .wiki-builder-field-header {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-field-heading {
+    flex: 0 0 100%;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-field-header > .wiki-builder-field-name-setting.setting-item {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-field-name-setting .setting-item-control {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: nowrap;
+    width: 100%;
+    gap: 6px;
+  }
+
+  /* Números, valores e menus de link em uma linha compacta. */
+  .wiki-builder-document-modal .wiki-builder-values-editor > .wiki-builder-value-setting.setting-item {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr);
+    align-items: center;
+    gap: 6px;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-value-setting .setting-item-info {
+    flex: 0 0 auto;
+    width: auto;
+    min-height: 0;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-value-setting .setting-item-control {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 6px;
+    width: 100%;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-value-setting .setting-item-control input[type="text"] {
+    flex: 1 1 auto;
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* Conteúdo livre: rótulo e campo acima, botões organizados abaixo. */
+  .wiki-builder-document-modal .wiki-builder-free-item-editor > .setting-item {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-free-item-editor .setting-item-info {
+    flex: 0 0 auto;
+    width: 100%;
+    min-height: 0;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-free-item-editor .setting-item-control {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    width: 100%;
+    flex: 0 0 auto;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-free-item-editor .setting-item-control:has(> .wiki-builder-mobile-link-menu) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .wiki-builder-document-modal .wiki-builder-free-item-editor .setting-item-control input[type="text"] {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-free-item-editor .setting-item-control button {
+    width: 100%;
+    min-width: 0;
+    height: 38px;
+    min-height: 38px;
+    padding: 5px;
+  }
+
+  /* Botões de inclusão e rodapé sempre dentro da largura do modal. */
+  .wiki-builder-document-modal .wiki-builder-add-value .setting-item-control,
+  .wiki-builder-document-modal .wiki-builder-add-field .setting-item-control {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-add-value .setting-item-control:has(> button:only-child) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .wiki-builder-document-modal .wiki-builder-add-value .setting-item-control button,
+  .wiki-builder-document-modal .wiki-builder-add-field .setting-item-control button {
+    min-width: 0;
+    width: 100%;
+    height: auto;
+    white-space: normal;
+    padding: 8px;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-editor-footer .setting-item-control {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-editor-footer .setting-item-control > button {
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* As cores seguem o layout vertical dos demais editores mobile. */
+  .wiki-builder-document-modal .wiki-builder-theme-editor .setting-item:has(.wiki-builder-color-picker) {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-theme-editor .setting-item:has(.wiki-builder-color-picker) > .setting-item-info,
+  .wiki-builder-document-modal .wiki-builder-theme-editor .setting-item:has(.wiki-builder-color-picker) > .setting-item-control {
+    flex: 0 0 auto;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-theme-editor .setting-item:has(.wiki-builder-color-picker) > .setting-item-control {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-theme-editor .wiki-builder-color-picker {
+    box-sizing: border-box;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 100%;
+    height: 40px;
+    padding: 0;
+    border-radius: 999px;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-theme-editor .wiki-builder-color-picker::-webkit-color-swatch-wrapper {
+    padding: 0;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-theme-editor .wiki-builder-color-picker::-webkit-color-swatch {
+    border: 0;
+    border-radius: 999px;
+  }
+
+  .wiki-builder-document-modal .wiki-builder-theme-editor .wiki-builder-color-hex {
+    box-sizing: border-box;
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 100%;
+  }
+}

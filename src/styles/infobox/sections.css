@@ -1,0 +1,121 @@
+.wiki-builder-sections-editor {
+  display: grid;
+  gap: 14px;
+}
+
+.wiki-builder-section-wrapper {
+  position: relative;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 10px;
+  background: var(--background-primary);
+  overflow: hidden;
+}
+
+.wiki-builder-document-modal .wiki-builder-section-summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 54px;
+  margin: 0;
+  padding: 10px 150px 10px 49px;
+  background: var(--background-secondary);
+  cursor: pointer;
+  list-style: none;
+  box-sizing: border-box;
+}
+
+.wiki-builder-document-modal .wiki-builder-section-summary::-webkit-details-marker {
+  display: none;
+}
+
+.wiki-builder-document-modal .wiki-builder-section-summary::before {
+  content: "▾";
+  font-size: 11px;
+  color: var(--text-muted);
+  flex: 0 0 auto;
+}
+
+.wiki-builder-document-modal .wiki-builder-section-editor:not([open]) > .wiki-builder-section-summary::before {
+  content: "▸";
+}
+
+.wiki-builder-document-modal .wiki-builder-section-summary:hover {
+  background: var(--background-modifier-hover);
+}
+
+.wiki-builder-document-modal .wiki-builder-section-name {
+  font-weight: 650;
+}
+
+.wiki-builder-document-modal .wiki-builder-section-count {
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.wiki-builder-section-body {
+  padding: 14px 16px 16px;
+}
+
+.wiki-builder-section-body > .setting-item:first-child {
+  padding-top: 0;
+}
+
+.wiki-builder-document-modal .wiki-builder-section-drag-handle {
+  position: absolute;
+  z-index: 2;
+  top: 12px;
+  left: 10px;
+  width: 30px;
+  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  background: var(--interactive-normal);
+}
+
+.wiki-builder-document-modal .wiki-builder-section-actions {
+  position: absolute;
+  top: 12px;
+  right: 10px;
+  z-index: 3;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+  height: 30px;
+}
+
+.wiki-builder-document-modal .wiki-builder-section-actions > .wiki-builder-section-action-btn {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 30px;
+  width: 30px;
+  min-width: 30px;
+  height: 30px;
+  min-height: 30px;
+  margin: 0;
+  padding: 5px;
+  border: 0;
+  border-radius: 5px;
+  background: var(--interactive-normal);
+  color: var(--text-normal);
+  box-shadow: none;
+  line-height: 1;
+}
+
+.wiki-builder-document-modal .wiki-builder-section-actions > .wiki-builder-section-action-btn:hover:not(:disabled) {
+  background: var(--interactive-hover);
+}
+
+.wiki-builder-document-modal .wiki-builder-section-actions > .wiki-builder-section-action-btn:disabled {
+  opacity: .45;
+  cursor: default;
+}
+
+.wiki-builder-document-modal .wiki-builder-section-summary::before {
+  font-size: 17px;
+  line-height: 1;
+}

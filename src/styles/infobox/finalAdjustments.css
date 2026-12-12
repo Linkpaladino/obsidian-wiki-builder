@@ -1,0 +1,125 @@
+/* Centraliza a Infobox em telas pequenas. */
+@media (max-width: 600px) {
+  body.is-mobile .markdown-reading-view .el-pre:has(.wiki-builder-infobox),
+  body.is-mobile .markdown-source-view.is-live-preview .cm-embed-block:has(.wiki-builder-infobox),
+  body.is-mobile .markdown-source-view.is-live-preview .cm-preview-code-block:has(.wiki-builder-infobox),
+  .markdown-reading-view .el-pre:has(.wiki-builder-infobox),
+  .markdown-source-view.is-live-preview .cm-embed-block:has(.wiki-builder-infobox),
+  .markdown-source-view.is-live-preview .cm-preview-code-block:has(.wiki-builder-infobox) {
+    float: none;
+    clear: both;
+    width: min(300px, 100%);
+    max-width: 100%;
+    margin: 0 auto 20px;
+    box-sizing: border-box;
+  }
+
+  .wiki-builder-infobox.wiki-builder-position-direita,
+  .wiki-builder-infobox.wiki-builder-position-esquerda {
+    float: none;
+    width: min(300px, 100%);
+    max-width: 100%;
+    margin: 0 auto 20px;
+  }
+
+  .markdown-reading-view .el-pre .wiki-builder-infobox,
+  .markdown-source-view.is-live-preview .cm-embed-block .wiki-builder-infobox,
+  .markdown-source-view.is-live-preview .cm-preview-code-block .wiki-builder-infobox {
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .wiki-builder-gallery-tab,
+  .wiki-builder-gallery-arrow,
+  .wiki-builder-edit {
+    touch-action: manipulation;
+  }
+}
+
+body.is-mobile .wiki-builder-image-preview-modal {
+  width: min(96vw, 1400px);
+  max-width: 96vw;
+  max-height: 90dvh;
+}
+
+body.is-mobile .wiki-builder-image-preview-modal .wiki-builder-image-preview-full {
+  max-height: 78dvh;
+}
+
+.wiki-builder-infobox td.wiki-builder-field-label,
+.wiki-builder-infobox .wiki-builder-field-value,
+.wiki-builder-infobox .wiki-builder-free-value {
+  font-size: 14px;
+}
+
+.wiki-builder-infobox .wiki-builder-section {
+  padding: 0;
+}
+
+.wiki-builder-infobox .wiki-builder-section-toggle {
+  appearance: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+  min-height: 36px;
+  padding: 8px 34px;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: 1.25;
+  text-align: center;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.wiki-builder-infobox .wiki-builder-section-toggle:hover {
+  background: rgba(255,255,255,.08);
+}
+
+.wiki-builder-infobox .wiki-builder-section-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}
+
+.wiki-builder-infobox .wiki-builder-section-chevron {
+  position: absolute;
+  right: 10px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.wiki-builder-infobox .wiki-builder-section-chevron svg {
+  width: 16px;
+  height: 16px;
+}
+
+.wiki-builder-infobox .wiki-builder-section-content[hidden] {
+  display: none;
+}
+
+/* Posicionamento lateral no Live Preview. */
+@media (min-width: 601px) {
+  .markdown-source-view.is-live-preview .wiki-builder-infobox.wiki-builder-position-direita {
+    float: right;
+    clear: none;
+    margin: 0 0 20px 24px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .markdown-source-view.is-live-preview .wiki-builder-infobox.wiki-builder-position-esquerda {
+    float: left;
+    clear: none;
+    margin: 0 24px 20px 0;
+    position: relative;
+    z-index: 1;
+  }
+}

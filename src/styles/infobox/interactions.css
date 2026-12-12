@@ -1,0 +1,107 @@
+.wiki-builder-drag-handle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 22px;
+  min-width: 22px;
+  font-size: 20px;
+  line-height: 1;
+  color: var(--text-muted);
+  cursor: grab;
+  user-select: none;
+}
+
+.wiki-builder-drag-handle:active {
+  cursor: grabbing;
+}
+
+.wiki-builder-drag-handle:hover {
+  color: var(--text-normal);
+}
+
+.wiki-builder-section-drag-handle {
+  position: absolute;
+  z-index: 2;
+  top: 11px;
+  left: 10px;
+}
+
+.wiki-builder-section-summary {
+  padding-left: 42px;
+}
+
+.wiki-builder-dragging {
+  opacity: .45;
+}
+
+.wiki-builder-drop-target {
+  outline: 2px dashed var(--interactive-accent);
+  outline-offset: -3px;
+}
+
+.wiki-builder-field-header {
+  width: 100%;
+}
+
+.wiki-builder-field-name-setting {
+  min-width: 0;
+  width: 100%;
+}
+
+.wiki-builder-field-name-setting .setting-item-control {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.wiki-builder-field-name-setting .setting-item-control > input {
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+}
+
+.wiki-builder-field-name-setting .setting-item-control .setting-item-control {
+  width: 100%;
+}
+
+.wiki-builder-document-modal .wiki-builder-fullwidth-name.setting-item {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.wiki-builder-document-modal .wiki-builder-fullwidth-name > .setting-item-info,
+.wiki-builder-document-modal .wiki-builder-fullwidth-name > .setting-item-control {
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  flex: 0 0 auto;
+}
+
+.wiki-builder-document-modal .wiki-builder-fullwidth-name > .setting-item-control {
+  display: flex;
+  justify-content: stretch;
+}
+
+.wiki-builder-document-modal .wiki-builder-fullwidth-name input[type="text"] {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  flex: 1 1 auto;
+  box-sizing: border-box;
+}
+
+/* Controles de link acessíveis em dispositivos móveis. */
+.wiki-builder-mobile-link-menu {
+  flex: 0 0 36px;
+  width: 36px;
+  min-height: 36px;
+  padding: 0;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  background: var(--background-secondary);
+  color: var(--text-normal);
+  cursor: pointer;
+  touch-action: manipulation;
+}

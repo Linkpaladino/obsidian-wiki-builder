@@ -1,0 +1,113 @@
+/* As cores individuais têm prioridade sobre as globais. */
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-tab,
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-tab:hover,
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-tab.is-active {
+  color: var(--wiki-builder-gallery-categorias, var(--wiki-builder-gallery-global-categorias, var(--text-normal)));
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-tab.is-active {
+  border-bottom-color: var(--wiki-builder-gallery-indicador, var(--wiki-builder-gallery-global-indicador, var(--interactive-accent)));
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-caption {
+  color: var(--wiki-builder-gallery-legendas, var(--wiki-builder-gallery-global-legendas, var(--text-muted)));
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-caption a {
+  color: var(--wiki-builder-gallery-links, var(--wiki-builder-gallery-global-links, var(--link-color)));
+}
+
+.wiki-builder-gallery-editor-theme {
+  margin-top: 18px;
+  border-top: 1px solid var(--background-modifier-border);
+  padding-top: 10px;
+}
+
+.wiki-builder-gallery-editor-body > .setting-item:first-child {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+}
+
+.wiki-builder-gallery-editor-body > .setting-item:first-child > .setting-item-info,
+.wiki-builder-gallery-editor-body > .setting-item:first-child > .setting-item-control {
+  flex: 0 0 auto;
+  width: 100%;
+  max-width: 100%;
+}
+
+.wiki-builder-gallery-editor-body > .setting-item:first-child > .setting-item-control input {
+  width: 100%;
+  max-width: 100%;
+}
+
+.wiki-builder-gallery-editor-image {
+  background: var(--background-primary);
+}
+
+.wiki-builder-gallery-editor-body > .setting-item:last-child > .setting-item-control,
+.wiki-builder-gallery-editor-body > .setting-item:last-child > .setting-item-control > button {
+  width: 100%;
+  max-width: 100%;
+}
+
+.wiki-builder-gallery-editor-image {
+  background: color-mix(in srgb, var(--background-primary) 72%, black 28%);
+}
+
+.wiki-builder-gallery-editor-footer {
+  border-top: none;
+}
+
+/* Remove o divisor aplicado pelo Setting do Obsidian. */
+.wiki-builder-gallery-editor-modal .wiki-builder-gallery-editor-body > .setting-item:last-child {
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+  box-shadow: none;
+}
+
+.wiki-builder-gallery-editor-modal .wiki-builder-gallery-editor-body > .setting-item:last-child::before,
+.wiki-builder-gallery-editor-modal .wiki-builder-gallery-editor-body > .setting-item:last-child::after {
+  display: none;
+}
+
+.modal > .modal-content.wiki-builder-gallery-editor-modal {
+  padding-right: 26px;
+}
+
+.wiki-builder-gallery-editor-modal > .setting-item:has(> .setting-item-control > button) {
+  width: 100%;
+}
+
+.wiki-builder-gallery-editor-modal > .setting-item:has(> .setting-item-control > button) > .setting-item-control,
+.wiki-builder-gallery-editor-modal > .setting-item:has(> .setting-item-control > button) > .setting-item-control > button {
+  width: 100%;
+  max-width: 100%;
+}
+
+.wiki-builder-gallery-editor-category > .wiki-builder-gallery-editor-header > .wiki-builder-gallery-editor-toggle,
+.wiki-builder-gallery-editor-category > .wiki-builder-gallery-editor-header > .wiki-builder-gallery-editor-toggle:is(:hover, :focus, :active) {
+  background: transparent;
+  box-shadow: none;
+  border: 0;
+  outline: none;
+  border-radius: 0;
+}
+
+.wiki-builder-gallery-editor-modal .wiki-builder-gallery-editor-header > .wiki-builder-gallery-editor-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 650;
+  padding-left: 0;
+}
+
+/* O divisor fica abaixo do botão de adicionar categoria. */
+.wiki-builder-gallery-editor-modal .wiki-builder-gallery-editor-footer {
+  border-top: 1px solid var(--background-modifier-border);
+  margin-top: 24px;
+  padding-top: 14px;
+}

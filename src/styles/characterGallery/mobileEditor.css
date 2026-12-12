@@ -1,0 +1,182 @@
+/* Editor da Galeria de Personagens em telas estreitas. Não altera a galeria renderizada. */
+@media (max-width: 820px), (pointer: coarse) {
+  .modal:has(> .modal-content.wiki-builder-characters-editor-modal) {
+    box-sizing: border-box;
+    width: calc(100vw - 16px);
+    max-width: calc(100vw - 16px);
+    min-width: 0;
+    overflow-x: hidden;
+  }
+
+  .modal > .modal-content.wiki-builder-characters-editor-modal {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding-inline: 14px;
+    overflow-x: hidden;
+  }
+
+  /* Grupos grandes mantêm a altura natural, mesmo em modais flexíveis. */
+  .modal > .modal-content.wiki-builder-characters-editor-modal > .wiki-builder-characters-editor-group,
+  .modal > .modal-content.wiki-builder-characters-editor-modal > .wiki-builder-characters-editor-add-group,
+  .modal > .modal-content.wiki-builder-characters-editor-modal > .wiki-builder-characters-editor-footer {
+    flex-shrink: 0;
+  }
+
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-group,
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-card {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  /* Os controles de reordenação podem quebrar a linha sem ficar cortados. */
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-header,
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-card-header {
+    flex-wrap: wrap;
+    height: auto;
+    max-height: none;
+    gap: 7px;
+  }
+
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-toggle,
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-card-header strong {
+    flex: 1 1 95px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-count {
+    flex: 0 1 auto;
+    min-width: 0;
+    white-space: normal;
+  }
+
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-actions {
+    flex: 0 0 auto;
+    flex-wrap: nowrap;
+    margin-inline-start: auto;
+    gap: 5px;
+  }
+
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-actions button {
+    flex: 0 0 34px;
+    width: 34px;
+    min-width: 34px;
+    height: 36px;
+    min-height: 36px;
+  }
+
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-body {
+    min-width: 0;
+    padding: 10px;
+  }
+
+  /* O nome do grupo e o botão de links usam a mesma linha. */
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-body > .setting-item:first-child .setting-item-control,
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-fields .setting-item-control {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-body > .setting-item:first-child .setting-item-control input[type="text"],
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-fields .setting-item-control input[type="text"] {
+    flex: 1 1 150px;
+    width: auto;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .wiki-builder-characters-editor-modal .wiki-builder-mobile-link-menu {
+    flex: 0 0 40px;
+    width: 40px;
+    min-width: 40px;
+    height: 40px;
+    margin: 0;
+  }
+
+  /* A prévia fica sobre os campos e nunca é esticada. */
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-card-content {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-preview {
+    align-self: center;
+    flex: 0 0 auto;
+    width: 125px;
+    height: 150px;
+  }
+
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-fields {
+    flex: 1 1 auto;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-fields .setting-item {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 7px;
+  }
+
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-fields .setting-item-info,
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-fields .setting-item-control {
+    flex: 0 0 auto;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-fields > .setting-item:first-child .setting-item-control > button {
+    width: 100%;
+    min-width: 0;
+    white-space: normal;
+  }
+
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-fields .setting-item-description {
+    overflow-wrap: anywhere;
+  }
+
+  /* Sliders ficam largos o suficiente para ajustes com o dedo. */
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-sliders {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-range input {
+    min-height: 30px;
+  }
+
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-reset,
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-add-button {
+    width: 100%;
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  /* Excluir, cancelar e salvar sem disputarem espaço no rodapé. */
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-footer .setting-item-control {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    min-width: 0;
+    gap: 8px;
+    margin: 0;
+  }
+
+  .wiki-builder-characters-editor-modal .wiki-builder-characters-editor-footer .setting-item-control > button {
+    width: 100%;
+    min-width: 0;
+    margin-inline: 0;
+    white-space: normal;
+  }
+}

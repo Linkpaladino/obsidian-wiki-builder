@@ -1,0 +1,54 @@
+/* A ordem dos imports preserva a cascata dos estilos. */
+
+/* Infobox */
+@import "./infobox/infobox.css";
+@import "./infobox/floatLayout.css";
+@import "./infobox/content.css";
+@import "./infobox/finalAdjustments.css";
+@import "./infobox/modal.css";
+@import "./infobox/sections.css";
+@import "./infobox/fields.css";
+@import "./infobox/footer.css";
+@import "./infobox/interactions.css";
+@import "./infobox/theme.css";
+
+/* Galerias */
+@import "./gallery/gallery.css";
+@import "./gallery/editorLayout.css";
+@import "./gallery/interactions.css";
+@import "./gallery/editorAdjustments.css";
+@import "./characterGallery/characterGallery.css";
+@import "./characterGallery/editorLayout.css";
+@import "./characterGallery/editorCards.css";
+@import "./characterGallery/editorAdjustments.css";
+
+/* Imagem flutuante */
+@import "./floatingImage/floatingImage.css";
+@import "./floatingImage/floatLayout.css";
+@import "./floatingImage/editorLayout.css";
+@import "./floatingImage/editorControls.css";
+
+/* Contorno do Live Preview */
+@import "./stableFloatPreview.css";
+
+/* Ajustes responsivos de smartphone */
+@import "./mobileLayout.css";
+@import "./infobox/mobileEditor.css";
+@import "./gallery/mobileEditor.css";
+@import "./characterGallery/mobileEditor.css";
+@import "./floatingImage/mobileEditor.css";
+
+/* Fundo personalizado */
+@import "./background/background.css";
+
+.wiki-builder-footer-with-delete .setting-item-control {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.wiki-builder-footer-with-delete .setting-item-control > button:first-child {
+  margin-right: auto;
+}

@@ -1,0 +1,104 @@
+/* O botão de edição fica antes das abas. */
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) > .wiki-builder-gallery-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) > .wiki-builder-gallery-toolbar > .wiki-builder-gallery-tabs {
+  flex: 1 1 auto;
+  min-width: 0;
+  border-bottom: 0;
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) > .wiki-builder-gallery-toolbar > .wiki-builder-gallery-edit-button {
+  flex: 0 0 24px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 30px;
+  padding: 0;
+  margin: 0 0 3px;
+  background: transparent;
+  color: var(--text-muted);
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  cursor: pointer;
+}
+
+/* O botão de edição aparece apenas no Live Preview. */
+.markdown-source-view.mod-cm6.is-live-preview .wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) > .wiki-builder-gallery-toolbar > .wiki-builder-gallery-edit-button {
+  display: inline-flex;
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) > .wiki-builder-gallery-toolbar > .wiki-builder-gallery-edit-button:hover {
+  color: var(--text-normal);
+  background: transparent;
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) > .wiki-builder-gallery-toolbar > .wiki-builder-gallery-edit-button svg {
+  width: 17px;
+  height: 17px;
+}
+
+/* A alça separa o arraste dos demais controles. */
+.wiki-builder-gallery-editor-drag-handle {
+  flex: 0 0 26px;
+  width: 26px;
+  height: 28px;
+  padding: 3px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  cursor: grab;
+  touch-action: auto;
+}
+
+.wiki-builder-gallery-editor-drag-handle:active {
+  cursor: grabbing;
+}
+
+.wiki-builder-gallery-editor-drag-handle svg {
+  width: 17px;
+  height: 17px;
+}
+
+.wiki-builder-gallery-editor-drop-target {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: -2px;
+  border-radius: 5px;
+}
+
+.wiki-builder-gallery-editor-header.is-dragging,
+.wiki-builder-gallery-editor-image-header.is-dragging {
+  opacity: .5;
+}
+
+@media (max-width: 540px) {
+  .wiki-builder-gallery-editor-image-content {
+    flex-direction: column;
+  }
+
+  .wiki-builder-gallery-editor-thumbnail {
+    flex-basis: auto;
+    width: 100%;
+  }
+
+  .wiki-builder-gallery-editor-fields {
+    width: 100%;
+  }
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) > .wiki-builder-gallery-toolbar > .wiki-builder-gallery-edit-button:is(:hover, :focus, :active) {
+  background: transparent;
+  box-shadow: none;
+}
+

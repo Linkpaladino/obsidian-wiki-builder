@@ -1,0 +1,200 @@
+/* Galeria de Personagens */
+
+.wiki-builder-characters {
+  --wb-ch-fundo: var(--wiki-builder-characters-fundo, var(--wiki-builder-characters-global-fundo, #bdbdbd));
+  --wb-ch-faixa: var(--wiki-builder-characters-faixa, var(--wiki-builder-characters-global-faixa, #101010));
+  --wb-ch-nome: var(--wiki-builder-characters-nome, var(--wiki-builder-characters-global-nome, #a6dde3));
+  --wb-ch-borda: var(--wiki-builder-characters-borda, var(--wiki-builder-characters-global-borda, #438ea8));
+  --wb-ch-titulos: var(--wiki-builder-characters-titulos, var(--wiki-builder-characters-global-titulos, #b5dce0));
+  width: 100%;
+  min-width: 0;
+  margin: 12px 0 22px;
+  clear: both;
+}
+
+/* A galeria de personagens começa abaixo das imagens flutuantes no Modo de Leitura. */
+.markdown-reading-view .el-pre:has(.wiki-builder-characters) {
+  clear: both;
+}
+
+.wiki-builder-characters-group {
+  margin: 0 0 28px;
+  min-width: 0;
+}
+
+.wiki-builder-characters-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 14px;
+}
+
+.wiki-builder-characters-heading h3 {
+  display: inline-block;
+  margin: 0;
+  padding: 0;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--wb-ch-titulos);
+  border: 0;
+}
+
+.wiki-builder-characters-edit {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  min-width: 25px;
+  padding: 0;
+  border: 0;
+  background: transparent !important;
+  color: var(--wb-ch-titulos);
+  box-shadow: none !important;
+  cursor: pointer;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview .wiki-builder-characters-edit {
+  display: inline-flex;
+}
+
+.wiki-builder-characters-edit svg {
+  width: 15px;
+  height: 15px;
+}
+
+.wiki-builder-characters-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 16px 10px;
+  width: 100%;
+  min-width: 0;
+}
+
+.wiki-builder-characters-card {
+  position: relative;
+  flex: 0 0 150px;
+  width: 150px;
+  height: 180px;
+  border: 2px solid var(--wb-ch-borda);
+  background: var(--wb-ch-fundo);
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.wiki-builder-characters-frame {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.wiki-builder-characters-image-button {
+  display: block;
+  position: absolute;
+  inset: 0;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
+.wiki-builder-characters-image-button img {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  max-width: none;
+  margin: 0;
+  transform: none;
+  object-fit: contain;
+  object-position: center;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Proporção já preservada no cálculo de tamanho do enquadramento. */
+.wiki-builder-characters-image-button img.wb-character-image-positioned,
+.wiki-builder-characters-editor-preview img.wb-character-image-positioned {
+  position: absolute;
+  right: auto;
+  bottom: auto;
+  max-width: none;
+  max-height: none;
+  object-fit: fill;
+  object-position: center;
+  transform: none;
+  transform-origin: center;
+}
+
+.wiki-builder-characters-missing {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  width: 100%;
+  height: 100%;
+  color: #333;
+  font-size: 12px;
+}
+
+.wiki-builder-characters-label {
+  position: absolute;
+  z-index: 2;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 5px 3px;
+  background: color-mix(in srgb, var(--wb-ch-faixa) 82%, transparent);
+  color: var(--wb-ch-nome);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.wiki-builder-characters-label a,
+.wiki-builder-characters-label a:visited,
+.wiki-builder-characters-label a:hover {
+  color: inherit !important;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.wiki-builder-characters-label a:hover {
+  text-decoration: underline;
+}
+
+.wiki-builder-characters-empty {
+  padding: 14px;
+  color: var(--text-muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+.wiki-builder-character-preview-modal .modal-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wiki-builder-character-preview-modal .modal-content img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+}
+

@@ -1,0 +1,9 @@
+{
+  "id": "wiki-builder",
+  "name": "Wiki Builder",
+  "version": "0.1.0",
+  "minAppVersion": "1.13.7",
+  "description": "Build custom wikis with infoboxes, art and character galleries, floating images, and customizable note backgrounds.",
+  "author": "Linkpaladino",
+  "isDesktopOnly": false
+}

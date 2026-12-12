@@ -1,0 +1,166 @@
+/* Editor visual */
+
+.modal:has(> .modal-content.wiki-builder-characters-editor-modal) {
+  width: min(920px, calc(100vw - 32px));
+  max-width: calc(100vw - 32px);
+  min-width: 0;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+.modal > .modal-content.wiki-builder-characters-editor-modal {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: hidden;
+  box-sizing: border-box;
+  padding-right: 26px;
+}
+
+.wiki-builder-characters-editor-modal *,
+.wiki-builder-characters-editor-modal *::before,
+.wiki-builder-characters-editor-modal *::after {
+  box-sizing: border-box;
+}
+
+.wiki-builder-characters-editor-hint {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin: 0 0 16px;
+}
+
+.wiki-builder-characters-editor-theme {
+  margin: 4px 0 20px;
+}
+
+.wiki-builder-characters-editor-theme h3 {
+  font-size: 18px;
+  font-weight: 700;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.wiki-builder-characters-editor-modal .setting-item,
+.wiki-builder-characters-editor-modal .setting-item-control {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.wiki-builder-characters-editor-modal .setting-item-control {
+  flex-wrap: wrap;
+}
+
+.wiki-builder-characters-editor-modal input[type="text"] {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.wiki-builder-characters-editor-group {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 9px;
+  margin: 12px 0;
+  overflow: hidden;
+}
+
+.wiki-builder-characters-editor-header,
+.wiki-builder-characters-editor-card-header {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.wiki-builder-characters-editor-header {
+  padding: 10px;
+  background: var(--background-secondary);
+}
+
+.wiki-builder-characters-editor-toggle {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 6px 3px;
+  background: transparent !important;
+  box-shadow: none !important;
+  border: 0;
+  font-size: 14px;
+  font-weight: 650;
+  text-align: left;
+  white-space: normal;
+}
+
+.wiki-builder-characters-editor-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 0 0 auto;
+}
+
+.wiki-builder-characters-editor-actions button {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  min-width: 30px;
+  height: 30px;
+  padding: 4px;
+}
+
+.wiki-builder-characters-editor-actions svg {
+  width: 16px;
+  height: 16px;
+}
+
+.wiki-builder-characters-editor-handle {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 27px;
+  width: 27px;
+  height: 30px;
+  padding: 3px;
+  border: 0;
+  box-shadow: none;
+  background: var(--interactive-normal);
+  color: var(--text-muted);
+  cursor: grab;
+}
+
+.wiki-builder-characters-editor-handle:active {
+  cursor: grabbing;
+}
+
+.wiki-builder-characters-editor-handle svg {
+  width: 17px;
+  height: 17px;
+}
+
+.wiki-builder-characters-editor-drop {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: -2px;
+}
+
+.wiki-builder-characters-editor-header.is-dragging,
+.wiki-builder-characters-editor-card-header.is-dragging {
+  opacity: .5;
+}
+
+.wiki-builder-characters-editor-body {
+  padding: 12px;
+  min-width: 0;
+}
+
+.wiki-builder-characters-editor-body > .setting-item:first-child {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+}
+
+.wiki-builder-characters-editor-body > .setting-item:first-child > .setting-item-info,
+.wiki-builder-characters-editor-body > .setting-item:first-child > .setting-item-control {
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.wiki-builder-characters-editor-body > .setting-item:first-child input {
+  width: 100%;
+}
+

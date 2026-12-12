@@ -1,0 +1,113 @@
+.wiki-builder-float-editor-picker {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+}
+
+.wiki-builder-float-editor-preview {
+  flex: 0 0 125px;
+  width: 125px;
+  min-height: 125px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 5px;
+  background: transparent;
+  overflow: hidden;
+  color: var(--text-muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+.wiki-builder-float-editor-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  max-height: 160px;
+  object-fit: contain;
+}
+
+.wiki-builder-float-editor-picker-info {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+}
+
+.wiki-builder-float-editor-picker-info small {
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+.wiki-builder-float-editor-range {
+  margin: 14px 0;
+}
+
+.wiki-builder-float-editor-range-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 5px;
+}
+
+.wiki-builder-float-editor-range input {
+  width: 100%;
+  cursor: pointer;
+}
+
+.wiki-builder-float-editor-footer {
+  border-top: 1px solid var(--background-modifier-border);
+  padding-top: 12px;
+  margin-top: 14px;
+}
+
+.wiki-builder-float-editor-footer .setting-item {
+  border: 0;
+  padding: 0;
+}
+
+.wiki-builder-float-editor-modal .wiki-builder-float-editor-footer .setting-item-info {
+  display: none;
+}
+
+.wiki-builder-float-editor-modal .wiki-builder-float-editor-footer .setting-item-control {
+  display: flex;
+  flex: 1 1 100%;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.wiki-builder-float-editor-modal .wiki-builder-float-editor-footer .wiki-builder-footer-with-delete .setting-item-control > button:first-child {
+  margin-inline-start: 0;
+  margin-inline-end: auto;
+}
+
+@media (max-width: 520px) {
+  .wiki-builder-float-editor-picker {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-caption-setting {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-caption-setting .setting-item-info,
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-caption-setting .setting-item-control {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+}

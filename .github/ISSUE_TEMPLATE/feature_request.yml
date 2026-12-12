@@ -1,0 +1,43 @@
+name: Feature Request
+description: Suggest a new feature or improvement for Wiki Builder.
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for sharing your ideas! Please check existing issues before submitting. Suggestions in English or Brazilian Portuguese are welcome.
+        Avoid sharing private vault content or personal information.
+  - type: dropdown
+    id: feature
+    attributes:
+      label: Related feature
+      multiple: true
+      options:
+        - Infobox
+        - Art Gallery
+        - Character Gallery
+        - Floating Image
+        - Custom Background
+        - Settings / General
+        - New feature
+        - Other / Not sure
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to improve?
+      description: Describe the problem, limitation or use case behind your suggestion.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Proposed feature or improvement
+      description: Explain how you would like it to work.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add examples, alternative approaches, screenshots or mockups if helpful.

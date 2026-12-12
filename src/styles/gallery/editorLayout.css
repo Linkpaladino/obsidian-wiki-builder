@@ -1,0 +1,211 @@
+/* Editor visual da galeria. */
+
+/* A largura é aplicada ao modal, não apenas ao conteúdo. */
+.modal:has(> .modal-content.wiki-builder-gallery-editor-modal) {
+  width: min(920px, calc(100vw - 32px));
+  max-width: calc(100vw - 32px);
+  min-width: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.modal > .modal-content.wiki-builder-gallery-editor-modal {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.wiki-builder-gallery-editor-modal *,
+.wiki-builder-gallery-editor-modal *::before,
+.wiki-builder-gallery-editor-modal *::after {
+  box-sizing: border-box;
+}
+
+.wiki-builder-gallery-editor-category,
+.wiki-builder-gallery-editor-header,
+.wiki-builder-gallery-editor-body,
+.wiki-builder-gallery-editor-image,
+.wiki-builder-gallery-editor-image-header,
+.wiki-builder-gallery-editor-image-content,
+.wiki-builder-gallery-editor-fields {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.wiki-builder-gallery-editor-header,
+.wiki-builder-gallery-editor-image-header {
+  flex-wrap: wrap;
+}
+
+.wiki-builder-gallery-editor-toggle {
+  min-width: 0;
+}
+
+.wiki-builder-gallery-editor-modal .setting-item {
+  min-width: 0;
+  max-width: 100%;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.wiki-builder-gallery-editor-modal .setting-item-info {
+  min-width: 0;
+  flex: 1 1 180px;
+  overflow-wrap: anywhere;
+}
+
+.wiki-builder-gallery-editor-modal .setting-item-control {
+  min-width: 0;
+  max-width: 100%;
+  flex-wrap: wrap;
+}
+
+.wiki-builder-gallery-editor-modal .setting-item-control input {
+  max-width: 100%;
+  min-width: 0;
+}
+
+.wiki-builder-gallery-editor-modal .setting-item-description {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .modal:has(> .modal-content.wiki-builder-gallery-editor-modal) {
+    width: calc(100vw - 16px);
+    max-width: calc(100vw - 16px);
+  }
+
+  .wiki-builder-gallery-editor-image-content {
+    flex-direction: column;
+  }
+
+  .wiki-builder-gallery-editor-thumbnail {
+    flex-basis: auto;
+    width: 100%;
+  }
+
+  .wiki-builder-gallery-editor-fields {
+    width: 100%;
+  }
+}
+
+.wiki-builder-gallery-editor-hint {
+  color: var(--text-muted);
+  font-size: 13px;
+  margin: 0 0 18px;
+}
+
+.wiki-builder-gallery-editor-category {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 9px;
+  margin: 12px 0;
+  overflow: hidden;
+}
+
+.wiki-builder-gallery-editor-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px;
+  background: var(--background-secondary);
+}
+
+.wiki-builder-gallery-editor-toggle {
+  flex: 1;
+  text-align: left;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  font-weight: 600;
+  white-space: normal;
+}
+
+.wiki-builder-gallery-editor-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.wiki-builder-gallery-editor-actions button {
+  min-width: 28px;
+  padding: 4px 7px;
+}
+
+.wiki-builder-gallery-editor-body {
+  padding: 12px;
+}
+
+.wiki-builder-gallery-editor-image {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  margin: 12px 0;
+  padding: 10px;
+}
+
+.wiki-builder-gallery-editor-image-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.wiki-builder-gallery-editor-image-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.wiki-builder-gallery-editor-thumbnail {
+  flex: 0 0 120px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--background-secondary);
+  border-radius: 6px;
+  color: var(--text-muted);
+  font-size: 12px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.wiki-builder-gallery-editor-thumbnail img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.wiki-builder-gallery-editor-fields {
+  flex: 1;
+  min-width: 0;
+}
+
+.wiki-builder-gallery-editor-caption-row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 8px;
+}
+
+.wiki-builder-gallery-editor-caption-row label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.wiki-builder-gallery-editor-caption-row textarea {
+  width: 100%;
+  height: 62px;
+  min-height: 62px;
+  max-height: 62px;
+  resize: none;
+}
+
+.wiki-builder-gallery-editor-footer {
+  margin-top: 18px;
+  border-top: 1px solid var(--background-modifier-border);
+  padding-top: 8px;
+}
+

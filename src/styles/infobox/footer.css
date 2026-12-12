@@ -1,0 +1,33 @@
+.wiki-builder-editor-footer {
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+.wiki-builder-editor-footer .setting-item {
+  border: 0;
+  padding: 0;
+}
+
+.wiki-builder-editor-footer .setting-item-info {
+  display: none;
+}
+
+.wiki-builder-editor-footer .setting-item-control {
+  width: 100%;
+  justify-content: flex-end;
+}
+
+@media (max-width: 560px) {
+  .wiki-builder-section-body {
+    padding: 10px;
+  }
+
+  .wiki-builder-field-header {
+    flex-wrap: wrap;
+  }
+
+  .wiki-builder-field-name-setting {
+    min-width: 100%;
+  }
+}

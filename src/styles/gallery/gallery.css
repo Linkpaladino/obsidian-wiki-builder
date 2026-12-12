@@ -1,0 +1,150 @@
+/* Galeria independente da Infobox. */
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) {
+  width: 100%;
+  min-width: 0;
+  margin: 0.75em 0 1.25em;
+}
+
+/* A galeria independente respeita os blocos flutuantes no Modo de Leitura. */
+.markdown-reading-view .el-pre:has(.wiki-builder-gallery):not(:has(.wiki-builder-infobox)) {
+  clear: both;
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-tabs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--background-modifier-border);
+  scrollbar-width: thin;
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-tab {
+  flex: 0 0 auto;
+  height: 40px;
+  padding: 0 13px;
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  box-shadow: none;
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-tab:hover {
+  color: var(--text-normal);
+  background: var(--background-modifier-hover);
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-tab.is-active {
+  color: var(--text-normal);
+  border-bottom-color: var(--interactive-accent);
+  font-weight: 600;
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-panel {
+  padding-top: 14px;
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px 14px;
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-item {
+  min-width: 0;
+  text-align: center;
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-image-area {
+  height: 220px;
+  max-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-image-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  cursor: zoom-in;
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-image-button:hover {
+  background: transparent;
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-image-button img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 220px;
+  object-fit: contain;
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-caption {
+  padding-top: 8px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-caption a {
+  color: var(--link-color);
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-empty,
+.wiki-builder-gallery-missing {
+  padding: 14px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-missing {
+  border: 1px dashed var(--background-modifier-border);
+  border-radius: 6px;
+}
+
+@media (max-width: 780px) {
+  .wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .wiki-builder-gallery:not(.wiki-builder-infobox .wiki-builder-gallery) .wiki-builder-gallery-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.wiki-builder-gallery-preview-modal .modal-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wiki-builder-gallery-preview-image {
+  display: block;
+  max-width: 100%;
+  max-height: 80vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+

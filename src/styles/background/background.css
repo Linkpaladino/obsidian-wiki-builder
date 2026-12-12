@@ -1,0 +1,119 @@
+/* Fundo exclusivo da nota, sem participar do fluxo do editor. */
+.wb-background-host {
+  position: relative;
+  isolation: isolate;
+}
+
+.wb-background-host > .wb-background-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.wb-background-layer > .wb-background-image {
+  position: absolute;
+  inset: 0;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  pointer-events: none;
+}
+
+.wb-background-layer > .wb-background-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-color: #000000;
+}
+
+.wb-background-host > :not(.wb-background-layer) {
+  position: relative;
+  z-index: 1;
+}
+
+.wb-background-host,
+.wb-background-host .markdown-source-view,
+.wb-background-host .markdown-reading-view,
+.wb-background-host .markdown-preview-view,
+.wb-background-host .cm-editor,
+.wb-background-host .cm-scroller {
+  background-color: transparent !important;
+}
+
+/* Configurações e modal de fundo. */
+.wb-background-controls .wb-background-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100px;
+  max-height: 180px;
+  margin: 8px 0 12px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  overflow: hidden;
+  color: var(--text-muted);
+}
+
+.wb-background-controls .wb-background-preview img {
+  display: block;
+  max-width: 100%;
+  max-height: 180px;
+  object-fit: contain;
+}
+
+.modal:has(> .modal-content.wb-background-note-modal) {
+  width: min(720px, calc(100vw - 24px));
+  max-width: calc(100vw - 24px);
+}
+
+@media (max-width: 820px), (pointer: coarse) {
+  .wb-background-note-modal .setting-item,
+  .wb-background-settings .setting-item {
+    flex-wrap: wrap;
+    min-width: 0;
+    gap: 8px;
+  }
+
+  .wb-background-note-modal .setting-item-control,
+  .wb-background-settings .setting-item-control {
+    min-width: 0;
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .wb-background-note-modal input[type="range"],
+  .wb-background-settings input[type="range"] {
+    width: min(100%, 280px);
+  }
+
+  .wb-background-note-modal > .setting-item,
+  .wb-background-note-modal > .wb-background-controls {
+    flex-shrink: 0;
+  }
+
+  .wb-background-note-modal > .setting-item:last-child .setting-item-control {
+    display: flex;
+    width: 100%;
+    gap: 8px;
+  }
+
+  .wb-background-note-modal > .setting-item:last-child button {
+    flex: 1 1 140px;
+  }
+}
+
+.wb-background-image-details {
+  margin: -4px 0 14px;
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+}
+
+.wb-background-image-details > div + div {
+  margin-top: 4px;
+}
+
+.wb-background-image-warning {
+  color: var(--text-warning);
+}

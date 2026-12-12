@@ -1,0 +1,188 @@
+/* Editor da Imagem Flutuante em telas estreitas e dispositivos de toque. */
+@media (max-width: 820px), (pointer: coarse) {
+  .modal:has(> .modal-content.wiki-builder-float-editor-modal) {
+    box-sizing: border-box;
+    width: calc(100vw - 16px);
+    max-width: calc(100vw - 16px);
+    min-width: 0;
+    overflow-x: hidden;
+  }
+
+  .modal > .modal-content.wiki-builder-float-editor-modal {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding-inline: 14px;
+    overflow-x: hidden;
+  }
+
+  /* As seções não encolhem quando o modal precisa rolar verticalmente. */
+  .modal > .modal-content.wiki-builder-float-editor-modal > .wiki-builder-float-editor-hint,
+  .modal > .modal-content.wiki-builder-float-editor-modal > .wiki-builder-float-editor-colors,
+  .modal > .modal-content.wiki-builder-float-editor-modal > .wiki-builder-float-editor-section,
+  .modal > .modal-content.wiki-builder-float-editor-modal > .wiki-builder-float-editor-footer {
+    flex-shrink: 0;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-section,
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-colors {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  /* Cada controle recebe a largura de que precisa sem comprimir a descrição. */
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-colors .setting-item,
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-section .setting-item {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-colors .setting-item-info,
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-colors .setting-item-control,
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-section .setting-item-info,
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-section .setting-item-control {
+    flex: 0 0 auto;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .wiki-builder-float-editor-modal .setting-item-description {
+    overflow-wrap: anywhere;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-colors .setting-item-control,
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-section .setting-item-control {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* A prévia fica centralizada, com o seletor e o caminho logo abaixo. */
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-picker {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-preview {
+    align-self: center;
+    flex: 0 0 auto;
+    width: min(100%, 160px);
+    max-width: 100%;
+    min-height: 145px;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-preview img {
+    max-height: 185px;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-picker-info {
+    flex: 0 0 auto;
+    align-items: stretch;
+    width: 100%;
+    min-width: 0;
+    gap: 8px;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-picker-info small {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-picker-info > button {
+    width: 100%;
+    min-width: 0;
+    white-space: normal;
+  }
+
+  /* Legenda e link usam campos inteiros, com botões acessíveis ao toque. */
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-caption-setting {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-caption-setting .setting-item-info,
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-caption-setting .setting-item-control {
+    flex: 0 0 auto;
+    align-self: stretch;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-caption-setting textarea {
+    width: 100%;
+    min-width: 0;
+    min-height: 105px;
+    max-height: none;
+    resize: vertical;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-section .setting-item-control input[type="text"] {
+    flex: 1 1 160px;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-section .setting-item-control > button {
+    width: 100%;
+    min-width: 0;
+    white-space: normal;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-section .setting-item-control select {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-colors .setting-item-control input[type="text"] {
+    flex: 1 1 100px;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-range {
+    min-width: 0;
+    margin: 14px 0;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-range-header {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-range input[type="range"] {
+    width: 100%;
+    min-width: 0;
+    min-height: 32px;
+  }
+
+  /* Os botões finais permanecem visíveis e não disputam espaço. */
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-footer .setting-item-control {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    min-width: 0;
+    gap: 8px;
+    margin: 0;
+  }
+
+  .wiki-builder-float-editor-modal .wiki-builder-float-editor-footer .setting-item-control > button {
+    width: 100%;
+    min-width: 0;
+    margin-inline: 0;
+    white-space: normal;
+  }
+}

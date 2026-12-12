@@ -1,0 +1,90 @@
+.wiki-builder-infobox.wiki-builder-position-direita {
+  float: right;
+  margin: 0 0 20px 24px;
+}
+
+.wiki-builder-infobox.wiki-builder-position-esquerda {
+  float: left;
+  margin: 0 24px 20px 0;
+}
+
+/* O wrapper flutua para permitir o contorno no Modo de Leitura. */
+.markdown-reading-view .el-pre:has(.wiki-builder-infobox) {
+  clear: both;
+  width: 300px;
+  max-width: 45%;
+  margin: 0 0 20px 24px;
+  float: right;
+}
+
+.markdown-reading-view .el-pre:has(.wiki-builder-position-esquerda) {
+  float: left;
+  margin: 0 24px 20px 0;
+}
+
+/* Evita uma segunda flutuação dentro do wrapper. */
+.markdown-reading-view .el-pre .wiki-builder-infobox {
+  float: none;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .markdown-reading-view .el-pre:has(.wiki-builder-infobox) {
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 20px;
+  }
+
+  .wiki-builder-infobox.wiki-builder-position-direita,
+  .wiki-builder-infobox.wiki-builder-position-esquerda {
+    float: none;
+    max-width: 100%;
+    margin: 0 0 20px;
+  }
+}
+
+/* Preserva o posicionamento dos blocos no Live Preview. */
+@media (min-width: 601px) {
+  .markdown-source-view.is-live-preview .cm-preview-code-block.cm-embed-block:has(.wiki-builder-infobox) {
+    width: 300px;
+    max-width: 45%;
+    float: right;
+    clear: none;
+    margin: 0 0 20px 24px;
+    position: relative;
+    z-index: 5;
+    isolation: isolate;
+    pointer-events: auto;
+  }
+
+  .markdown-source-view.is-live-preview .cm-preview-code-block.cm-embed-block:has(.wiki-builder-position-esquerda) {
+    float: left;
+    margin: 0 24px 20px 0;
+  }
+
+  .markdown-source-view.is-live-preview .cm-preview-code-block.cm-embed-block .wiki-builder-infobox {
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .markdown-source-view.is-live-preview .cm-preview-code-block.cm-embed-block:has(.wiki-builder-infobox) {
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 20px;
+  }
+
+  .markdown-source-view.is-live-preview .cm-preview-code-block.cm-embed-block .wiki-builder-infobox {
+    float: none;
+    max-width: 100%;
+    margin: 0;
+  }
+}
+

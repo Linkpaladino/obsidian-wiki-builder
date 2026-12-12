@@ -1,0 +1,66 @@
+/* O bloco Markdown flutua no Modo de Leitura. */
+@media (min-width: 701px) {
+  .markdown-reading-view .el-pre:has(.wiki-builder-floating-image) {
+    box-sizing: border-box;
+    float: right;
+    clear: both;
+    width: max-content;
+    max-width: 48%;
+    margin: 0 0 16px 0;
+    padding: 0;
+    position: relative;
+  }
+
+  .markdown-reading-view .el-pre:has(.wiki-builder-float-left) {
+    float: left;
+    margin: 0 0 16px 0;
+  }
+
+  .markdown-reading-view .el-pre:has(.wiki-builder-floating-image) .wiki-builder-floating-image {
+    float: none;
+  }
+
+  /* O wrapper mantém o contorno no Live Preview. */
+  .markdown-source-view.is-live-preview .cm-preview-code-block.cm-embed-block:has(.wiki-builder-floating-image) {
+    box-sizing: border-box;
+    float: right;
+    clear: none;
+    width: max-content;
+    max-width: 48%;
+    margin: 0 0 16px 0;
+    padding: 0;
+    position: relative;
+    z-index: 5;
+    isolation: isolate;
+    pointer-events: auto;
+  }
+
+  .markdown-source-view.is-live-preview .cm-preview-code-block.cm-embed-block:has(.wiki-builder-float-left) {
+    float: left;
+    margin: 0 0 16px 0;
+  }
+
+  .markdown-source-view.is-live-preview .cm-preview-code-block.cm-embed-block:has(.wiki-builder-floating-image) .wiki-builder-floating-image {
+    float: none;
+  }
+}
+
+/* Evita sobreposição em telas estreitas. */
+@media (max-width: 700px) {
+  .markdown-reading-view .el-pre:has(.wiki-builder-floating-image),
+  .markdown-source-view.is-live-preview .cm-preview-code-block.cm-embed-block:has(.wiki-builder-floating-image) {
+    float: none;
+    clear: both;
+    width: min(100%, var(--file-line-width, 100%));
+    max-width: 100%;
+    margin: 0 0 18px;
+    padding: 0;
+    position: relative;
+  }
+
+  .wiki-builder-floating-image {
+    max-width: 100%;
+    margin: 0;
+  }
+}
+

@@ -1,0 +1,150 @@
+.wiki-builder-floating-image {
+  --wb-float-background: var(--wb-float-local-background, var(--wiki-builder-float-global-fundo, #d6d6d6));
+  --wb-float-border: var(--wb-float-local-border, var(--wiki-builder-float-global-borda, #474758));
+  --wb-float-caption-color: var(--wb-float-local-caption, var(--wiki-builder-float-global-legenda, #b5dce0));
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: var(--wb-float-width, 150px);
+  max-width: calc(100% - var(--wb-float-gap, 16px));
+  margin: 0;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: var(--wb-float-radius, 4px);
+  background: transparent;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.wiki-builder-floating-image.wiki-builder-float-right {
+  margin-left: var(--wb-float-gap, 16px);
+}
+
+.wiki-builder-floating-image.wiki-builder-float-left {
+  margin-right: var(--wb-float-gap, 16px);
+}
+
+.wiki-builder-floating-image.wb-float-has-background {
+  background: var(--wb-float-background);
+}
+
+.wiki-builder-floating-image.wb-float-has-border {
+  border-color: var(--wb-float-border);
+}
+
+.wiki-builder-floating-image .wiki-builder-float-image-area {
+  width: 100%;
+  min-height: 0;
+}
+
+.wiki-builder-floating-image .wiki-builder-float-image-zoom,
+.wiki-builder-floating-image .wiki-builder-float-image-link {
+  width: 100%;
+  display: block;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  /* A imagem define a altura do card, não o botão. */
+  height: auto !important;
+  min-height: 0;
+  max-height: none;
+  line-height: normal;
+  overflow: visible;
+  box-sizing: border-box;
+  background: transparent !important;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none !important;
+  outline-offset: -2px;
+}
+
+.wiki-builder-floating-image .wiki-builder-float-image-zoom {
+  cursor: zoom-in;
+}
+
+.wiki-builder-floating-image .wiki-builder-float-image-link {
+  cursor: pointer;
+}
+
+.wiki-builder-floating-image .wiki-builder-float-image-zoom img,
+.wiki-builder-floating-image .wiki-builder-float-image-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  object-fit: contain;
+  border: 0;
+  border-radius: 0;
+}
+
+.wiki-builder-floating-image .wiki-builder-float-caption {
+  display: block;
+  margin: 0;
+  padding: 7px 8px;
+  font-size: 13px;
+  text-align: center;
+  line-height: 1.4;
+  color: var(--wb-float-caption-color);
+  overflow-wrap: anywhere;
+}
+
+.wiki-builder-floating-image .wiki-builder-float-caption a {
+  color: var(--link-color);
+}
+
+.wiki-builder-floating-image .wiki-builder-float-missing {
+  min-height: 100px;
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.wiki-builder-floating-image .wiki-builder-float-edit {
+  position: absolute;
+  top: 5px;
+  right: auto;
+  bottom: auto;
+  left: 5px;
+  z-index: 2;
+  display: none;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 5px;
+  border-radius: 5px;
+  border: 0;
+  background: var(--background-secondary);
+  color: var(--text-normal);
+  cursor: pointer;
+}
+
+.wiki-builder-floating-image .wiki-builder-float-edit svg {
+  width: 17px;
+  height: 17px;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview .wiki-builder-floating-image .wiki-builder-float-edit {
+  display: grid;
+}
+
+.wiki-builder-float-preview-modal .modal-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wiki-builder-float-preview-modal .modal-content img {
+  display: block;
+  max-width: 100%;
+  max-height: 80vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+

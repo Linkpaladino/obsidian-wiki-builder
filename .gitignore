@@ -1,0 +1,35 @@
+# Editores
+.vscode/
+.idea/
+*.iml
+
+# Dependencias
+node_modules/
+
+# Arquivos gerados pelo build
+/main.js
+/styles.css
+*.map
+
+# Configuracoes locais do Obsidian
+data.json
+background.json
+language.json
+
+# Arquivos pessoais ou especificos do ambiente
+AGENTS.md
+deploy.ps1
+
+# Rascunhos e documentos de trabalho
+/README_RASCUNHO*.md
+/README_REVISAO*.md
+
+# Backups locais
+backups/
+*.bak
+*.orig
+*.tmp
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

@@ -1,0 +1,35 @@
+.wiki-builder-color-picker {
+  width: 42px;
+  height: 30px;
+  padding: 1px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.wiki-builder-color-hex {
+  width: 95px;
+  max-width: 95px;
+  font-family: monospace;
+}
+
+.wiki-builder-theme-editor {
+  margin: 18px 0;
+}
+
+.wiki-builder-global-colors {
+  margin: 12px 0;
+  padding: 10px 12px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+}
+
+.wiki-builder-global-colors summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.wiki-builder-global-colors p {
+  font-size: 12px;
+  color: var(--text-muted);
+}

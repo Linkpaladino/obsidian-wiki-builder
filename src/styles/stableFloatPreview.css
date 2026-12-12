@@ -1,0 +1,156 @@
+/* Mantém o contorno fora da área virtualizada do Live Preview. */
+.markdown-source-view.is-live-preview:not(.wb-stable-flow-off).wb-stable-flow-ready
+  .cm-preview-code-block.cm-embed-block:has(.wiki-builder-infobox, .wiki-builder-floating-image) {
+  float: none !important;
+  clear: none !important;
+  display: block !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  max-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  overflow: hidden !important;
+  visibility: hidden !important;
+}
+
+.markdown-source-view.is-live-preview:not(.wb-stable-flow-off).wb-stable-flow-ready
+  .cm-line.wb-stable-line-inset {
+  box-sizing: border-box;
+  margin-left: var(--wb-stable-inset-left, 0px) !important;
+  margin-right: var(--wb-stable-inset-right, 0px) !important;
+  min-width: 0;
+}
+
+/* O espaçador reserva altura sem interceptar eventos. */
+.wb-stable-block-clearance {
+  pointer-events: none;
+}
+
+/* A camada visual não participa da virtualização do CodeMirror. */
+.markdown-source-view.is-live-preview .wb-stable-float-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 15;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.wb-stable-float-layer.wb-stable-float-hidden {
+  display: none;
+}
+
+.wb-stable-float-layer.wb-stable-float-visible {
+  display: block;
+}
+
+.markdown-source-view.is-live-preview .wb-stable-float-card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  box-sizing: border-box;
+  pointer-events: auto;
+  isolation: isolate;
+}
+
+.markdown-source-view.is-live-preview .wb-stable-float-card[hidden] {
+  display: none !important;
+}
+
+.markdown-source-view.is-live-preview .wb-stable-float-card .wiki-builder-infobox {
+  float: none !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+}
+
+.markdown-source-view.is-live-preview .wb-stable-float-card .wiki-builder-floating-image {
+  float: none !important;
+  max-width: 100% !important;
+}
+
+/* Sem contorno ativo, mantém o bloco original na geometria do editor. */
+.markdown-source-view.is-live-preview:not(.wb-stable-flow-off):not(.wb-stable-flow-ready)
+  .cm-preview-code-block.cm-embed-block:has(.wiki-builder-infobox, .wiki-builder-floating-image) {
+  float: none !important;
+  clear: both !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  margin: 0 0 16px !important;
+  visibility: visible !important;
+}
+
+/* O alinhamento nativo é usado quando não há texto para contornar. */
+.markdown-source-view.is-live-preview:not(.wb-stable-flow-off):not(.wb-stable-flow-ready)
+  .cm-preview-code-block.cm-embed-block .wiki-builder-infobox {
+  float: none !important;
+  width: min(300px, 100%) !important;
+  max-width: 100% !important;
+  margin: 0 0 16px auto !important;
+}
+
+.markdown-source-view.is-live-preview:not(.wb-stable-flow-off):not(.wb-stable-flow-ready)
+  .cm-preview-code-block.cm-embed-block .wiki-builder-infobox.wiki-builder-position-esquerda {
+  margin: 0 auto 16px 0 !important;
+}
+
+.markdown-source-view.is-live-preview:not(.wb-stable-flow-off):not(.wb-stable-flow-ready)
+  .cm-preview-code-block.cm-embed-block .wiki-builder-floating-image.wiki-builder-float-right {
+  margin-left: auto !important;
+  margin-right: 0 !important;
+}
+
+.markdown-source-view.is-live-preview:not(.wb-stable-flow-off):not(.wb-stable-flow-ready)
+  .cm-preview-code-block.cm-embed-block .wiki-builder-floating-image.wiki-builder-float-left {
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
+/* O wrapper nativo ocupa toda a linha; o card mantém a largura definida. */
+.markdown-source-view.is-live-preview:not(.wb-stable-flow-off):not(.wb-stable-flow-ready)
+  .cm-preview-code-block.cm-embed-block:has(.wiki-builder-infobox) {
+  width: 100% !important;
+  max-width: 100% !important;
+  float: none !important;
+}
+
+.markdown-source-view.is-live-preview:not(.wb-stable-flow-off):not(.wb-stable-flow-ready)
+  .cm-preview-code-block.cm-embed-block:has(.wiki-builder-infobox) .markdown-rendered {
+  width: 100%;
+}
+
+.markdown-source-view.is-live-preview:not(.wb-stable-flow-off):not(.wb-stable-flow-ready)
+  .cm-preview-code-block.cm-embed-block .wiki-builder-infobox {
+  display: block !important;
+  float: none !important;
+  box-sizing: border-box !important;
+  width: min(300px, 100%) !important;
+  max-width: 100% !important;
+  margin: 0 0 16px auto !important;
+}
+
+.markdown-source-view.is-live-preview:not(.wb-stable-flow-off):not(.wb-stable-flow-ready)
+  .cm-preview-code-block.cm-embed-block .wiki-builder-infobox.wiki-builder-position-esquerda {
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
+/* Preserva o alinhamento da imagem em notas sem texto. */
+@media (min-width: 701px) {
+  .markdown-source-view.is-live-preview:not(.wb-stable-flow-off):not(.wb-stable-flow-ready)
+    .cm-preview-code-block:has(.wiki-builder-floating-image.wiki-builder-float-right) {
+    display: flow-root !important;
+    float: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .markdown-source-view.is-live-preview:not(.wb-stable-flow-off):not(.wb-stable-flow-ready)
+    .cm-preview-code-block .wiki-builder-floating-image.wiki-builder-float-right {
+    float: right !important;
+    margin: 0 0 16px !important;
+  }
+}

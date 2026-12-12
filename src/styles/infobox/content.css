@@ -1,0 +1,190 @@
+.wiki-builder-gallery-nav {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  min-width: 0;
+  height: 40px;
+  background: #111719;
+  border-bottom: 1px solid #30434b;
+}
+
+.wiki-builder-gallery-tabs {
+  display: flex;
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+}
+
+.wiki-builder-gallery-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.wiki-builder-gallery-nav .wiki-builder-gallery-tab {
+  appearance: none;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  min-width: 0;
+  margin: 0;
+  padding: 0 11px;
+  border: none;
+  border-radius: 0;
+  border-bottom: 2px solid transparent;
+  box-shadow: none;
+  background: transparent;
+  color: #aeb2b4;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.wiki-builder-gallery-nav .wiki-builder-gallery-tab:hover {
+  background: rgba(255,255,255,.045);
+  color: #fff;
+}
+
+.wiki-builder-gallery-nav .wiki-builder-gallery-tab.is-active,
+.wiki-builder-gallery-nav .wiki-builder-gallery-tab.is-active:hover {
+  background: transparent;
+  color: var(--wiki-builder-accent, var(--wiki-builder-global-accent, #f4ba36));
+  border-bottom-color: var(--wiki-builder-accent, var(--wiki-builder-global-accent, #f4ba36));
+}
+
+.wiki-builder-gallery-nav .wiki-builder-gallery-arrow {
+  appearance: none;
+  flex: 0 0 21px;
+  width: 21px;
+  height: 40px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  color: #b9bec0;
+  font-size: 23px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.wiki-builder-gallery-nav .wiki-builder-gallery-arrow:hover {
+  color: #fff;
+  background: rgba(255,255,255,.045);
+}
+
+.wiki-builder-gallery .wiki-builder-image {
+  padding: 0;
+}
+
+.wiki-builder-gallery .wiki-builder-image img {
+  border-radius: 0;
+}
+
+.wiki-builder-gallery-editor-row {
+  margin: 8px 0;
+}
+
+.wiki-builder-gallery-editor-row .setting-item {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.wiki-builder-infobox .wiki-builder-title {
+  color: var(--wiki-builder-nome, var(--wiki-builder-global-nome, #fff));
+}
+
+.wiki-builder-infobox .wiki-builder-section {
+  color: var(--wiki-builder-titulos, var(--wiki-builder-global-titulos, #fff));
+}
+
+.wiki-builder-infobox td.wiki-builder-field-label {
+  color: var(--wiki-builder-campos, var(--wiki-builder-global-campos, #fff));
+}
+
+.wiki-builder-infobox .wiki-builder-field-value,
+.wiki-builder-infobox .wiki-builder-free-value {
+  color: var(--wiki-builder-valores, var(--wiki-builder-global-valores, #80cbd3));
+}
+
+.wiki-builder-infobox .wiki-builder-free-title {
+  color: var(--wiki-builder-livreTitulos, var(--wiki-builder-global-livreTitulos, #fff));
+  font-weight: 700;
+  margin: 7px 0 4px;
+}
+
+.wiki-builder-infobox .wiki-builder-free-value {
+  margin: 3px 0;
+  overflow-wrap: anywhere;
+}
+
+.wiki-builder-infobox .wiki-builder-internal-link,
+.wiki-builder-infobox .wiki-builder-external-link {
+  color: var(--wiki-builder-links, var(--wiki-builder-global-links, #70afff));
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.wiki-builder-infobox .wiki-builder-internal-link:hover,
+.wiki-builder-infobox .wiki-builder-external-link:hover {
+  opacity: .8;
+}
+
+/* A prévia usa os limites da janela, não os da Infobox. */
+.wiki-builder-infobox .wiki-builder-image-clickable {
+  cursor: zoom-in;
+}
+
+.wiki-builder-infobox .wiki-builder-image-clickable:focus-visible {
+  outline: 2px solid var(--wiki-builder-accent, var(--wiki-builder-global-accent, #f4ba36));
+  outline-offset: -2px;
+}
+
+.wiki-builder-image-preview-modal {
+  width: min(96vw, 1400px);
+  max-width: 96vw;
+  max-height: 96vh;
+}
+
+.wiki-builder-image-preview-modal .modal-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  overflow: auto;
+}
+
+.wiki-builder-image-preview-modal .wiki-builder-image-preview-full {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: calc(96vh - 64px);
+  object-fit: contain;
+  margin: auto;
+  border-radius: 4px;
+}
+
+/* O campo livre ocupa toda a largura da tabela. */
+.wiki-builder-infobox td.wiki-builder-free-content {
+  width: 100%;
+  text-align: center;
+}
+
+/* O texto livre não herda o negrito dos rótulos. */
+.wiki-builder-infobox td.wiki-builder-free-content,
+.wiki-builder-infobox .wiki-builder-free-value {
+  font-weight: 400;
+}
+
+.wiki-builder-infobox .wiki-builder-free-title {
+  font-weight: 700;
+}
+

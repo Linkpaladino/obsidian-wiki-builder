@@ -1,0 +1,219 @@
+.wiki-builder-fields-editor {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.wiki-builder-field-editor {
+  padding: 14px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  background: var(--background-secondary-alt);
+}
+
+.wiki-builder-field-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.wiki-builder-field-heading {
+  font-size: var(--font-ui-smaller);
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.wiki-builder-field-name-setting {
+  flex: 1;
+  padding: 0;
+  border: 0;
+}
+
+.wiki-builder-field-name-setting .setting-item-control {
+  width: 100%;
+}
+
+.wiki-builder-field-name-setting input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+}
+
+.wiki-builder-values-heading {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.wiki-builder-values-editor {
+  display: grid;
+  gap: 6px;
+}
+
+.wiki-builder-value-setting {
+  border: 0;
+  padding: 2px 0;
+  min-height: 34px;
+}
+
+.wiki-builder-value-setting .setting-item-info {
+  flex: 0 0 26px;
+}
+
+.wiki-builder-value-setting .setting-item-name {
+  color: var(--text-muted);
+}
+
+.wiki-builder-value-setting .setting-item-control {
+  flex: 1;
+}
+
+.wiki-builder-value-setting input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+}
+
+.wiki-builder-add-value,
+.wiki-builder-add-field,
+.wiki-builder-add-section {
+  border: 0;
+  padding: 10px 0 0;
+}
+
+.wiki-builder-add-value .setting-item-info,
+.wiki-builder-add-field .setting-item-info,
+.wiki-builder-add-section .setting-item-info {
+  display: none;
+}
+
+.wiki-builder-add-value .setting-item-control,
+.wiki-builder-add-field .setting-item-control,
+.wiki-builder-add-section .setting-item-control {
+  width: 100%;
+}
+
+.wiki-builder-add-value button,
+.wiki-builder-add-field button,
+.wiki-builder-add-section button {
+  width: 100%;
+}
+
+.wiki-builder-add-field button,
+.wiki-builder-add-section button {
+  border: 1px dashed var(--background-modifier-border);
+  background: transparent;
+}
+
+.wiki-builder-add-section {
+  margin-top: 12px;
+}
+
+.wiki-builder-free-item-editor .setting-item {
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.wiki-builder-free-item-editor .setting-item-control {
+  flex: 1;
+}
+
+.wiki-builder-free-item-editor input {
+  min-width: 110px;
+  flex: 1;
+}
+
+/* Alça de arraste acima do nome do campo. */
+.wiki-builder-document-modal .wiki-builder-field-editor {
+  padding-top: 8px;
+}
+
+.wiki-builder-document-modal .wiki-builder-field-drag-zone {
+  display: block;
+  height: 14px;
+  width: 100%;
+  margin: 0 0 6px;
+  cursor: grab;
+  border-radius: 4px;
+  user-select: none;
+  touch-action: none;
+}
+
+.wiki-builder-document-modal .wiki-builder-field-drag-zone:hover {
+  background: var(--background-modifier-hover);
+}
+
+.wiki-builder-document-modal .wiki-builder-field-drag-zone:active {
+  cursor: grabbing;
+}
+
+.wiki-builder-document-modal .wiki-builder-field-header > .wiki-builder-field-name-setting.setting-item {
+  border-top: none;
+  padding-top: 0;
+  margin-top: 0;
+}
+
+/* Evita as bordas padrão do Obsidian entre valores. */
+.wiki-builder-document-modal .wiki-builder-values-editor {
+  gap: 12px;
+}
+
+.wiki-builder-document-modal .wiki-builder-values-editor > .wiki-builder-value-setting.setting-item {
+  border-top: none;
+  border-bottom: none;
+  margin: 0;
+  padding: 0;
+  min-height: 36px;
+}
+
+.wiki-builder-document-modal .wiki-builder-field-editor > .wiki-builder-add-value.setting-item {
+  border-top: none;
+  margin-top: 12px;
+  padding-top: 10px;
+}
+
+.wiki-builder-document-modal .wiki-builder-value-setting .setting-item-info {
+  flex: 0 0 52px;
+}
+
+.wiki-builder-document-modal .wiki-builder-free-item-editor {
+  margin: 0 0 10px;
+}
+
+.wiki-builder-document-modal .wiki-builder-free-item-editor > .setting-item {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 12px;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-height: 36px;
+}
+
+.wiki-builder-document-modal .wiki-builder-free-item-editor .setting-item-info {
+  flex: 0 0 92px;
+  min-width: 0;
+}
+
+.wiki-builder-document-modal .wiki-builder-free-item-editor .setting-item-control {
+  display: flex;
+  flex: 1 1 auto;
+  min-width: 0;
+  gap: 5px;
+}
+
+.wiki-builder-document-modal .wiki-builder-free-item-editor .setting-item-control input[type="text"] {
+  flex: 1 1 auto;
+  width: 100%;
+  min-width: 0;
+}
+
+.wiki-builder-document-modal .wiki-builder-free-item-editor .setting-item-control button {
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  padding: 5px;
+}

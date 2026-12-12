@@ -1,0 +1,96 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in Wiki Builder.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve Wiki Builder! Please check existing issues before submitting. Reports in English or Brazilian Portuguese are welcome.
+        Do not share private vault content, personal information, or credentials. Use a minimal example whenever possible.
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Wiki Builder version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: obsidian-version
+    attributes:
+      label: Obsidian version
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Android
+        - iOS / iPadOS
+        - Desktop mobile emulation
+        - Other / Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: feature
+    attributes:
+      label: Affected feature
+      multiple: true
+      options:
+        - Infobox
+        - Art Gallery
+        - Character Gallery
+        - Floating Image
+        - Custom Background
+        - Settings / General
+        - Other / Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Viewing mode
+      multiple: true
+      options:
+        - Live Preview
+        - Reading Mode
+        - Source Mode
+        - Not applicable / Not sure
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Describe the bug or unexpected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: List the steps needed to reproduce the problem. If it is intermittent, describe when it occurs.
+      placeholder: |
+        1. Open a note...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should have happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Theme, CSS snippets and other plugins
+      description: If relevant, mention your theme and any related plugins or snippets. Does the issue also occur with the default theme and other plugins disabled?
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Additional context
+      description: Attach screenshots, GIFs, sanitized code blocks or relevant console errors if available.
