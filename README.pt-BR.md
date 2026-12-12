@@ -79,10 +79,12 @@ Cada Infobox pode seguir as cores globais do plugin ou utilizar uma combinação
   <tr>
     <td align="center"><img src="./docs/images/infobox-theme-default.png" width="250" alt="Infobox com cores padrão"></td>
     <td align="center"><img src="./docs/images/infobox-theme-gold.png" width="250" alt="Infobox com combinação dourada"></td>
+    <td align="center"><img src="./docs/images/infobox-theme-crimson.png" width="250" alt="Infobox com combinação vermelho-carmesim"></td>
   </tr>
   <tr>
     <td align="center"><b>Default</b></td>
     <td align="center"><b>Royal Gold</b></td>
+    <td align="center"><b>Crimson Red</b></td>
   </tr>
 </table>
 
@@ -178,10 +180,12 @@ As cores do fundo, da borda e da legenda podem ser personalizadas individualment
 <table>
   <tr>
     <td align="center"><img src="./docs/images/floating-image-style-original.png" width="250" alt="Ilustração sem fundo ou borda"></td>
+    <td align="center"><img src="./docs/images/floating-image-style-border.png" width="250" alt="Ilustração apenas com borda"></td>
     <td align="center"><img src="./docs/images/floating-image-style-background.png" width="250" alt="Ilustração com fundo e borda"></td>
   </tr>
   <tr>
     <td align="center"><b>Sem fundo e borda</b></td>
+    <td align="center"><b>Apenas com borda</b></td>
     <td align="center"><b>Com fundo e borda</b></td>
   </tr>
 </table>

@@ -79,10 +79,12 @@ Each Infobox can follow the plugin's global colors or use its own color scheme. 
   <tr>
     <td align="center"><img src="./docs/images/infobox-theme-default.png" width="250" alt="Infobox with default colors"></td>
     <td align="center"><img src="./docs/images/infobox-theme-gold.png" width="250" alt="Infobox with a gold color scheme"></td>
+    <td align="center"><img src="./docs/images/infobox-theme-crimson.png" width="250" alt="Infobox with a crimson color scheme"></td>
   </tr>
   <tr>
     <td align="center"><b>Default</b></td>
     <td align="center"><b>Royal Gold</b></td>
+    <td align="center"><b>Crimson Red</b></td>
   </tr>
 </table>
 
@@ -178,10 +180,12 @@ Background, border, and caption colors can be customized individually without mo
 <table>
   <tr>
     <td align="center"><img src="./docs/images/floating-image-style-original.png" width="250" alt="Illustration without a background or border"></td>
+    <td align="center"><img src="./docs/images/floating-image-style-border.png" width="250" alt="Illustration with a border only"></td>
     <td align="center"><img src="./docs/images/floating-image-style-background.png" width="250" alt="Illustration with a background and border"></td>
   </tr>
   <tr>
     <td align="center"><b>Without background and border</b></td>
+    <td align="center"><b>With border only</b></td>
     <td align="center"><b>With background and border</b></td>
   </tr>
 </table>
